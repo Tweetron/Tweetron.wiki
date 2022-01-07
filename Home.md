@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="250px" src="https://github.com/CubeZeero/Tweetron/raw/main/RM_img/rm_icon.png">
+  <img width="250px" src="https://github.com/CubeZeero/Tweetron/raw/main/wiki/rm_icon.png">
 </p>
 
 # Tweetron
