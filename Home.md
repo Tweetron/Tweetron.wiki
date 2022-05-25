@@ -12,6 +12,10 @@ TweetronはOBSブラウザーソースを使用してツイートを画面上に
 
 Windowsのみ対応 (Windows10動作確認済)
 
+## 解説動画
+
+[https://www.youtube.com/watch?v=UquQhBAS3h4](https://www.youtube.com/watch?v=UquQhBAS3h4)
+
 ## ダウンロード
 
 こちらから最新版をダウンロードしてください
